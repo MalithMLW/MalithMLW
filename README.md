@@ -1,16 +1,15 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**MalithMLW/MalithMLW** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <img src="logo-animated.svg" alt="MLW Exploit - Malith Wijekoon" width="420" />
 
-Here are some ideas to get you started:
+  <h2>Welcome to My CTF & Writeups Collection!</h2>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  <p>Click the button below to view all my Writeups, TryHackMe, and HackTheBox lists.</p>
+
+  <br>
+
+  <a href="https://github.com/MalithMLW?tab=stars">
+    <img src="stars-button.svg" alt="View My Stars & Writeups" width="378" height="189" />
+  </a>
+
+</div>
